@@ -1,4 +1,4 @@
-A list of the various developers and other volunteers working on this project, our availability and our specialties
+A list of the various developers and other volunteers working on this project, our availability and our specialties. If you're part of the effort, please sound off here: https://github.com/Twin-Cities-Mutual-Aid/twin-cities-aid-distribution-locations/issues/3
 
 | Name	| Role	| Skills	| Availability (Central time)	| Slack handle	| Github handle	| Local	|
 |----|----|----|:----:|----|----|----|
