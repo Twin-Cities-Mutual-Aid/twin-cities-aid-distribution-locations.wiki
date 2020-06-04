@@ -8,3 +8,4 @@ A list of the various developers and other volunteers working on this project, o
 | Saman Bemel-Benrud | | front and backend programming, product designer, Mapbox, mapping, and UX | intermittently ~10am - 10pm CT | @samanpwbb | @samanpwbb | yes |
 | Matt Decuir | | Ruby/Rails, React, javascript, SQL, spreadsheets, product, and community-oriented projects | intermittently all day | @experimatt | @experimatt | yes |
 | Jason Thibeault	| 	| Ops, networking, DNS, Python, Google Scripts, AWS, Docker, data transformation, data entry	| 10am - 10pm	| @Jason Thibeault	| @jasonthibeault	| no	|
+| Andy Dayton | 	| js, react, golang, python, etc..	| Work 10-6 Tu-Th	| @Andy Dayton	| @andyinabox	| yes	|
